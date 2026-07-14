@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>자주묻는 질문 — 김포마이펫</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="paw">🐾</span>김포<strong>마이펫</strong></a>
+    <nav class="gnb" aria-label="주 메뉴">
+      <ul>
+        <li><a href="index.html">홈</a></li>
+        <li><a href="services.html">서비스 소개</a></li>
+        <li><a href="price.html">요금안내</a></li>
+        <li><a href="notice.html">공지사항</a></li>
+        <li><a href="faq.html" class="active">자주묻는 질문</a></li>
+        <li><a href="contact.html">문의하기</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex;align-items:center;gap:16px;">
+      <span class="tagline">Where Pets Matter!</span>
+      <a href="contact.html" class="btn btn-pink header-cta">방문 상담 예약</a>
+      <button class="hamburger" id="menuOpen" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-top">
+    <a href="index.html" class="logo"><span class="paw">🐾</span>김포<strong>마이펫</strong></a>
+    <button class="menu-close" id="menuClose" aria-label="메뉴 닫기">✕</button>
+  </div>
+  <ul class="mobile-nav">
+    <li><a href="index.html">홈</a></li>
+    <li><a href="services.html">서비스 소개</a></li>
+    <li><a href="price.html">요금안내</a></li>
+    <li>
+      <button class="submenu-toggle">고객지원 <span class="sign">+</span></button>
+      <ul class="submenu">
+        <li><a href="notice.html">공지사항</a></li>
+        <li><a href="faq.html">자주묻는 질문</a></li>
+        <li><a href="contact.html">문의하기</a></li>
+      </ul>
+    </li>
+  </ul>
+  <div class="mobile-menu-cta">
+    <a href="contact.html" class="btn btn-outline">문의하기</a>
+    <a href="contact.html" class="btn btn-pink">방문 상담 예약</a>
+  </div>
+</div>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">FAQ</span>
+    <h1>자주묻는 <span class="accent">질문</span></h1>
+    <p>보호자님들이 가장 많이 궁금해하시는 내용을 모았습니다.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="max-width:860px;">
+    <ul class="notice-list">
+      <li class="notice-item">
+        <button class="notice-q"><span><span class="badge-cat">이용</span>예약 없이 방문해도 되나요?</span><span class="arrow">▾</span></button>
+        <div class="notice-a"><div class="notice-a-inner">
+          용품샵과 셀프목욕은 예약 없이 이용 가능합니다. 다만 미용·호텔·유치원은 아이별 맞춤 케어를 위해
+          사전 예약제로 운영되니 전화 또는 문의 폼으로 먼저 예약해 주세요.
+        </div></div>
+      </li>
+      <li class="notice-item">
+        <button class="notice-q"><span><span class="badge-cat">미용</span>미용 중 아이 모습을 볼 수 있나요?</span><span class="arrow">▾</span></button>
+        <div class="notice-a"><div class="notice-a-inner">
+          네. 미용 전·중·후 사진을 보내드리며, 요청하시면 중간 과정 영상도 공유해 드립니다.
+          매장 대기 공간에서 통유리로 미용 과정을 직접 보실 수도 있습니다.
+        </div></div>
+      </li>
+      <li class="notice-item">
+        <button class="notice-q"><span><span class="badge-cat">호텔</span>호텔링 준비물은 무엇인가요?</span><span class="arrow">▾</span></button>
+        <div class="notice-a"><div class="notice-a-inner">
+          평소 먹는 사료와 아이가 좋아하는 담요·장난감을 챙겨주시면 적응에 도움이 됩니다.
+          사료를 준비하지 못하신 경우 매장 프리미엄 사료로 급여해 드립니다(무료).
+        </div></div>
+      </li>
+      <li class="notice-item">
+        <button class="notice-q"><span><span class="badge-cat">호텔</span>접종을 안 했어도 호텔 이용이 가능한가요?</span><span class="arrow">▾</span></button>
+        <div class="notice-a"><div class="notice-a-inner">
+          모든 아이들의 안전을 위해 종합백신·켄넬코프 접종 완료 반려동물만 호텔·유치원 이용이 가능합니다.
+          접종 증명서 또는 병원 기록을 첫 방문 시 지참해 주세요.
+        </div></div>
+      </li>
+      <li class="notice-item">
+        <button class="notice-q"><span><span class="badge-cat">유치원</span>사나운 편인데 유치원에 다닐 수 있을까요?</span><span class="arrow">▾</span></button>
+        <div class="notice-a"><div class="notice-a-inner">
+          입학 전 무료 적응 테스트로 아이의 성향을 먼저 파악합니다. 친구들과 어울리기 어려운 경우
+          1:1 케어반 또는 단계별 사회화 프로그램을 추천해 드리니 걱정하지 않으셔도 됩니다.
+        </div></div>
+      </li>
+      <li class="notice-item">
+        <button class="notice-q"><span><span class="badge-cat">유치원</span>등하원 픽업은 어떻게 신청하나요?</span><span class="arrow">▾</span></button>
+        <div class="notice-a"><div class="notice-a-inner">
+          예약 시 픽업 주소를 알려주시면 됩니다. 김포 전 지역 운행하며 거리에 따라 소정의 요금이 부과됩니다.
+          정기권 회원은 할인 요금이 적용됩니다.
+        </div></div>
+      </li>
+      <li class="notice-item">
+        <button class="notice-q"><span><span class="badge-cat">고양이</span>고양이도 이용할 수 있나요?</span><span class="arrow">▾</span></button>
+        <div class="notice-a"><div class="notice-a-inner">
+          네. 고양이 미용과 고양이 전용 호텔룸을 운영합니다. 고양이는 환경 변화에 민감하므로
+          강아지 공간과 완전히 분리된 조용한 공간에서 케어하며, 사전 전화 상담 후 예약제로 진행됩니다.
+        </div></div>
+      </li>
+      <li class="notice-item">
+        <button class="notice-q"><span><span class="badge-cat">멤버십</span>멤버십은 약정이 있나요? 환불은 되나요?</span><span class="arrow">▾</span></button>
+        <div class="notice-a"><div class="notice-a-inner">
+          약정 없이 월 단위로 자동 갱신되며 언제든 해지할 수 있습니다.
+          횟수권은 유효기간 내 미사용분에 대해 이용약관에 따라 환불해 드립니다.
+        </div></div>
+      </li>
+      <li class="notice-item">
+        <button class="notice-q"><span><span class="badge-cat">결제</span>어떤 결제 수단을 사용할 수 있나요?</span><span class="arrow">▾</span></button>
+        <div class="notice-a"><div class="notice-a-inner">
+          카드, 현금, 계좌이체, 각종 간편결제(삼성페이·카카오페이·네이버페이)를 모두 지원합니다.
+          정기 멤버십은 카드 자동결제로 편리하게 이용하실 수 있습니다.
+        </div></div>
+      </li>
+    </ul>
+
+    <div class="center" style="margin-top:48px;">
+      <p class="section-sub" style="margin:0 auto 18px;">원하는 답변을 찾지 못하셨나요?</p>
+      <a href="contact.html" class="btn btn-pink">1:1 문의하기</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo"><span>🐾</span>김포<strong>마이펫</strong></div>
+        <div class="footer-info">
+          <span>대표 : 홍길동 &nbsp;|&nbsp; 사업자등록번호 : 000-00-00000</span>
+          <span>주소 : 경기도 김포시 김포한강로 000, 1층 김포마이펫</span>
+          <span>이메일 : hello@gimpomypet.kr</span>
+        </div>
+      </div>
+      <div class="footer-hours">
+        <h4>운영시간 안내</h4>
+        <p>평일·주말 10:00 – 20:00 (연중무휴)<br />호텔링 체크인/아웃 상시 상담</p>
+        <a href="tel:0310000000" class="tel">031-000-0000</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="services.html">서비스 소개</a>
+      <a href="price.html">요금안내</a>
+      <a href="#" class="strong">개인정보처리방침</a>
+      <a href="faq.html">자주묻는 질문</a>
+      <a href="contact.html">문의하기</a>
+    </div>
+    <p class="copyright">© 2026 GIMPO MYPET. All rights reserved. · 사진: Unsplash (무료 라이선스)</p>
+  </div>
+</footer>
+
+<a href="contact.html" class="fab" aria-label="문의하기">💬</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>

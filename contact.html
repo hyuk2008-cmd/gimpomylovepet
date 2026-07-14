@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>문의하기 — 김포마이펫</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="paw">🐾</span>김포<strong>마이펫</strong></a>
+    <nav class="gnb" aria-label="주 메뉴">
+      <ul>
+        <li><a href="index.html">홈</a></li>
+        <li><a href="services.html">서비스 소개</a></li>
+        <li><a href="price.html">요금안내</a></li>
+        <li><a href="notice.html">공지사항</a></li>
+        <li><a href="faq.html">자주묻는 질문</a></li>
+        <li><a href="contact.html" class="active">문의하기</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex;align-items:center;gap:16px;">
+      <span class="tagline">Where Pets Matter!</span>
+      <a href="contact.html" class="btn btn-pink header-cta">방문 상담 예약</a>
+      <button class="hamburger" id="menuOpen" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-top">
+    <a href="index.html" class="logo"><span class="paw">🐾</span>김포<strong>마이펫</strong></a>
+    <button class="menu-close" id="menuClose" aria-label="메뉴 닫기">✕</button>
+  </div>
+  <ul class="mobile-nav">
+    <li><a href="index.html">홈</a></li>
+    <li><a href="services.html">서비스 소개</a></li>
+    <li><a href="price.html">요금안내</a></li>
+    <li>
+      <button class="submenu-toggle">고객지원 <span class="sign">+</span></button>
+      <ul class="submenu">
+        <li><a href="notice.html">공지사항</a></li>
+        <li><a href="faq.html">자주묻는 질문</a></li>
+        <li><a href="contact.html">문의하기</a></li>
+      </ul>
+    </li>
+  </ul>
+  <div class="mobile-menu-cta">
+    <a href="contact.html" class="btn btn-outline">문의하기</a>
+    <a href="contact.html" class="btn btn-pink">방문 상담 예약</a>
+  </div>
+</div>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">CONTACT</span>
+    <h1>무엇이든 <span class="accent">물어보세요</span></h1>
+    <p>방문 상담 예약, 서비스 문의 등 궁금한 점을 남겨주시면 빠르게 답변드릴게요.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container contact-grid">
+
+    <!-- 좌측: 연락처 안내 -->
+    <div class="reveal">
+      <div class="contact-info-card">
+        <h3>🐾 김포마이펫 오시는 길</h3>
+        <div class="row"><span class="ico">📍</span><div><strong>주소</strong>경기도 김포시 김포한강로 000, 1층 김포마이펫</div></div>
+        <div class="row"><span class="ico">📞</span><div><strong>전화</strong>031-000-0000</div></div>
+        <div class="row"><span class="ico">✉️</span><div><strong>이메일</strong>hello@gimpomypet.kr</div></div>
+        <div class="row"><span class="ico">🕒</span><div><strong>운영시간</strong>평일·주말 10:00 – 20:00 (연중무휴)</div></div>
+        <div class="row"><span class="ico">🚗</span><div><strong>주차</strong>매장 앞 전용 주차장 이용 가능</div></div>
+      </div>
+      <p style="margin-top:18px;color:var(--sub);font-size:14px;">
+        급한 문의는 전화가 가장 빠릅니다. 미용 중에는 전화를 받기 어려울 수 있으니
+        문의 폼을 남겨주시면 확인 후 순차적으로 연락드립니다.
+      </p>
+    </div>
+
+    <!-- 우측: 문의 폼 -->
+    <div class="reveal">
+      <div class="privacy-box">
+        <h4>개인정보 수집·이용 안내</h4>
+        <p>
+          김포마이펫은 문의 접수 및 답변을 위해 아래와 같이 개인정보를 수집·이용합니다.<br /><br />
+          1. 수집 항목: 성명, 휴대전화번호, 이메일 주소<br />
+          2. 수집 목적: 문의 내용 확인 및 답변, 방문 상담 예약 안내<br />
+          3. 보유 기간: 문의 처리 완료 후 1년 (관계 법령에 따라 보존이 필요한 경우 해당 기간)<br />
+          4. 동의 거부 권리: 개인정보 수집·이용에 동의하지 않을 수 있으나, 이 경우 문의 접수가 제한됩니다.<br /><br />
+          수집된 개인정보는 문의 답변 목적 외에는 사용되지 않으며, 보유 기간 경과 시 지체 없이 파기됩니다.
+        </p>
+      </div>
+      <label class="consent-row">
+        <input type="checkbox" id="consent" />
+        개인정보 수집·이용에 동의합니다. <span style="color:var(--pink-600);">(필수)</span>
+      </label>
+
+      <form id="askForm" class="form-grid" novalidate>
+        <div class="half">
+          <div class="form-field">
+            <label for="name">성명 <span class="req">*</span></label>
+            <input type="text" id="name" name="name" required placeholder="이름을 입력해 주세요" />
+          </div>
+          <div class="form-field">
+            <label for="phone">휴대전화 <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" required placeholder="010-0000-0000" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="email">이메일</label>
+          <input type="email" id="email" name="email" placeholder="answer@example.com" />
+        </div>
+        <div class="form-field">
+          <label for="subject">제목 <span class="req">*</span></label>
+          <input type="text" id="subject" name="subject" required placeholder="예) 미용 예약 문의드립니다" />
+        </div>
+        <div class="form-field">
+          <label for="message">문의내용 <span class="req">*</span></label>
+          <textarea id="message" name="message" required placeholder="아이의 견종/묘종, 나이, 원하시는 서비스와 희망 날짜를 포함해 최소 20자 이상 작성해 주세요."></textarea>
+        </div>
+        <div class="form-btns">
+          <button type="submit" class="btn btn-pink">이메일로 문의 보내기</button>
+          <a href="tel:0310000000" class="btn btn-outline">📞 전화 상담하기</a>
+        </div>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo"><span>🐾</span>김포<strong>마이펫</strong></div>
+        <div class="footer-info">
+          <span>대표 : 홍길동 &nbsp;|&nbsp; 사업자등록번호 : 000-00-00000</span>
+          <span>주소 : 경기도 김포시 김포한강로 000, 1층 김포마이펫</span>
+          <span>이메일 : hello@gimpomypet.kr</span>
+        </div>
+      </div>
+      <div class="footer-hours">
+        <h4>운영시간 안내</h4>
+        <p>평일·주말 10:00 – 20:00 (연중무휴)<br />호텔링 체크인/아웃 상시 상담</p>
+        <a href="tel:0310000000" class="tel">031-000-0000</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="services.html">서비스 소개</a>
+      <a href="price.html">요금안내</a>
+      <a href="#" class="strong">개인정보처리방침</a>
+      <a href="faq.html">자주묻는 질문</a>
+      <a href="contact.html">문의하기</a>
+    </div>
+    <p class="copyright">© 2026 GIMPO MYPET. All rights reserved. · 사진: Unsplash (무료 라이선스)</p>
+  </div>
+</footer>
+
+<a href="tel:0310000000" class="fab" aria-label="전화 문의">📞</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
